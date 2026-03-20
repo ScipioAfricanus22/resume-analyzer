@@ -1,0 +1,5 @@
+pymupdf==1.23.26
+spacy==3.7.2
+scikit-learn==1.4.1.post1
+pandas==2.2.1
+numpy==1.26.4
